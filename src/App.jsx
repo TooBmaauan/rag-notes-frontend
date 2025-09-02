@@ -27,7 +27,7 @@ function App() {
               </ProtectedRoute>
             }
           />
-          {/* Add more routes here */}
+          {/* Add more routes here 0 */}
           <Route
             path="/notes/:noteId"
             element={
